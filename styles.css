@@ -1,0 +1,48 @@
+
+:root { --ring: 0 0% 15%; }
+.dark { color-scheme: dark; }
+.dark body { background: #0b1220; color: #e5e7eb; }
+.mockup-card {
+  background: radial-gradient(800px 300px at 100% 0%, rgba(255,255,255,.15), transparent),
+              radial-gradient(800px 300px at 0% 100%, rgba(255,255,255,.12), transparent);
+  border: 1px solid rgba(255,255,255,.1);
+}
+.input {
+  width: 100%; height: 44px; border-radius: 12px;
+  border: 1px solid rgb(203,213,225); padding: 0 12px;
+}
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.card {
+  border-radius: 18px;
+  background: linear-gradient(180deg, rgba(239, 24, 24, 0.85), rgba(238, 115, 115, 0.65));
+  backdrop-filter: blur(6px);
+  border: 1px solid rgba(15,23,42,.08);
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+.card:hover { transform: translateY(-4px); box-shadow: 0 20px 35px -15px rgba(2,6,23,.35); }
+.badge-ai {
+  background: linear-gradient(135deg,#6366f1,#db2777);
+  color:#fff; font-weight:700; font-size:.7rem; padding:.25rem .5rem; border-radius:999px;
+}
+.dark .card { background: linear-gradient(180deg, rgba(19, 51, 191, 0.9), rgba(2,6,23,.7)); border-color: rgba(148,163,184,.2); }
+#cartOverlay.show { opacity: 1; }
+#cartPanel.show { transform: translateX(0); }
+#toast.show { opacity: 1; pointer-events: auto; transition: opacity .3s ease; }
+
+/* .dark input,
+.dark select {
+  background-color: #0b1220;
+  color: #f1f5f9;
+  border-color: #334155;
+}
+.dark input::placeholder {
+  color: #949090;
+}
+.dark button {
+  background-color: #0b1220;
+  color: #f1f5f9;
+  border-color: #334155;
+}
+.dark button:hover {
+  background-color: #334155;
+} */
